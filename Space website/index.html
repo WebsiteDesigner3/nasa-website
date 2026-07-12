@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA | Explore the Beyond</title>
+    <meta name="description" content="Explore the beyond — NASA's journey through space, from historic launches to the future of human spaceflight.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">NASA</a>
+        <div class="nav-links">
+            <a href="mission.html">MISSION</a>
+        </div>
+    </nav>
+
+    <!-- Sound Toggle Button -->
+    <button class="sound-toggle" id="sound-toggle" aria-label="Toggle sound">
+        <svg class="icon-muted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg class="icon-unmuted" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none;">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <path d="M19.07 4.93a10 10 0 010 14.14"/>
+            <path d="M15.54 8.46a5 5 0 010 7.07"/>
+        </svg>
+    </button>
+
+    <!-- Full-screen Hero Video -->
+    <div class="hero-container">
+        <video id="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="./assets/nasa launch.mp4" type="video/mp4">
+        </video>
+
+        <!-- Gradient overlays -->
+        <div class="hero-gradient-top"></div>
+        <div class="hero-gradient-bottom"></div>
+
+        <!-- Hero Overlay: NASA Logo + Tagline -->
+        <div class="hero-overlay">
+            <img src="./assets/nasa_logo.png" alt="NASA Logo" class="nasa-logo">
+            <h1 class="hero-tagline">EXPLORE THE BEYOND</h1>
+            <a href="mission.html" class="hero-cta">VIEW MISSIONS <span>&rarr;</span></a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
